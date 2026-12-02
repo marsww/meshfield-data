@@ -1,0 +1,85 @@
+{
+  "events": 0,
+  "fields": [],
+  "format": 1,
+  "links": [
+    {
+      "a": 0,
+      "b": 3,
+      "owner": "cyan"
+    }
+  ],
+  "portals": [
+    {
+      "id": "P01",
+      "lat": 31.23024,
+      "lon": 121.47448,
+      "name": "数字盒子剧场",
+      "owner": "cyan",
+      "shield": 85
+    },
+    {
+      "id": "P02",
+      "lat": 31.23114,
+      "lon": 121.47382,
+      "name": "江苏银行",
+      "owner": "amber",
+      "shield": 65
+    },
+    {
+      "id": "P03",
+      "lat": 31.23102,
+      "lon": 121.47522,
+      "name": "餐厅",
+      "owner": "neutral",
+      "shield": 0
+    },
+    {
+      "id": "P04",
+      "lat": 31.23058,
+      "lon": 121.47198,
+      "name": "人民广场",
+      "owner": "cyan",
+      "shield": 75
+    },
+    {
+      "id": "P05",
+      "lat": 31.23195,
+      "lon": 121.47418,
+      "name": "舒蔡记",
+      "owner": "amber",
+      "shield": 45
+    },
+    {
+      "id": "P06",
+      "lat": 31.22914,
+      "lon": 121.4749,
+      "name": "大世界",
+      "owner": "cyan",
+      "shield": 85
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "dev-9cece7b7",
+    "ranked": false,
+    "start": null
+  },
+  "teams": {
+    "amber": {
+      "fields": 0,
+      "links": 0,
+      "mu": 100,
+      "players": 0,
+      "portals": 2
+    },
+    "cyan": {
+      "fields": 0,
+      "links": 1,
+      "mu": 150,
+      "players": 0,
+      "portals": 3
+    }
+  },
+  "updated": 1796218270
+}
