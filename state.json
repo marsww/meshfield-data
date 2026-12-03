@@ -1,5 +1,5 @@
 {
-  "events": 0,
+  "events": 2,
   "fields": [],
   "format": 1,
   "links": [],
@@ -22,9 +22,9 @@
       "fields": 0,
       "links": 0,
       "mu": 0,
-      "players": 0,
+      "players": 1,
       "portals": 0
     }
   },
-  "updated": 1796262508
+  "updated": 1796266113
 }
