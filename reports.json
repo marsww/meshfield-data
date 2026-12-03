@@ -1,4 +1,30 @@
 {
   "format": 1,
-  "reports": []
+  "reports": [
+    {
+      "hour": 1796292000,
+      "kind": "capture",
+      "portals": [
+        "B2WG"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796292000,
+      "kind": "capture",
+      "portals": [
+        "SJJZ"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796292000,
+      "kind": "link",
+      "portals": [
+        "B2WG",
+        "SJJZ"
+      ],
+      "team": "cyan"
+    }
+  ]
 }
