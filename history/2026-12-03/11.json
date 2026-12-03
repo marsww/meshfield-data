@@ -1,0 +1,53 @@
+{
+  "events": 40,
+  "fields": [],
+  "format": 1,
+  "links": [
+    {
+      "a": 0,
+      "b": 1,
+      "owner": "cyan"
+    }
+  ],
+  "portals": [
+    {
+      "id": "B2WG",
+      "lat": 31.2208466,
+      "lon": 121.4784338,
+      "name": "老西门",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "SJJZ",
+      "lat": 31.2299254,
+      "lon": 121.4828695,
+      "name": "豫园",
+      "owner": "cyan",
+      "shield": 100
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "teams": {
+    "amber": {
+      "fields": 0,
+      "links": 0,
+      "mu": 0,
+      "players": 0,
+      "portals": 0
+    },
+    "cyan": {
+      "fields": 0,
+      "links": 1,
+      "mu": 100,
+      "players": 2,
+      "portals": 2
+    }
+  },
+  "updated": 1796294360
+}
