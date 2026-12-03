@@ -2,6 +2,40 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796295600,
+      "kind": "capture",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796295600,
+      "kind": "capture",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796295600,
+      "kind": "link",
+      "portals": [
+        "DTFA",
+        "E4A7"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796295600,
+      "kind": "link",
+      "portals": [
+        "E4A7",
+        "B2WG"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1796292000,
       "kind": "capture",
       "portals": [
