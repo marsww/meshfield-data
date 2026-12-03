@@ -1,0 +1,30 @@
+{
+  "events": 11,
+  "fields": [],
+  "format": 1,
+  "links": [],
+  "portals": [],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "teams": {
+    "amber": {
+      "fields": 0,
+      "links": 0,
+      "mu": 0,
+      "players": 0,
+      "portals": 0
+    },
+    "cyan": {
+      "fields": 0,
+      "links": 0,
+      "mu": 0,
+      "players": 2,
+      "portals": 0
+    }
+  },
+  "updated": 1796267318
+}
