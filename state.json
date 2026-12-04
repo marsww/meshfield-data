@@ -1,5 +1,5 @@
 {
-  "events": 123,
+  "events": 131,
   "fields": [
     {
       "mu": 89919,
@@ -80,6 +80,14 @@
       "name": "上海大戏院",
       "owner": "cyan",
       "shield": 100
+    },
+    {
+      "id": "BN6M",
+      "lat": 31.2365768,
+      "lon": 121.5030405,
+      "name": "上海环球金融中心",
+      "owner": "cyan",
+      "shield": 100
     }
   ],
   "season": {
@@ -99,10 +107,10 @@
     "cyan": {
       "fields": 2,
       "links": 5,
-      "mu": 107316,
+      "mu": 107366,
       "players": 2,
-      "portals": 4
+      "portals": 5
     }
   },
-  "updated": 1796363749
+  "updated": 1796375160
 }

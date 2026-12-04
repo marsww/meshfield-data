@@ -1,0 +1,116 @@
+{
+  "events": 131,
+  "fields": [
+    {
+      "mu": 89919,
+      "owner": "cyan",
+      "v": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mu": 17197,
+      "owner": "cyan",
+      "v": [
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "format": 1,
+  "links": [
+    {
+      "a": 0,
+      "b": 2,
+      "owner": "cyan"
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "owner": "cyan"
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "owner": "cyan"
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "owner": "cyan"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "owner": "cyan"
+    }
+  ],
+  "portals": [
+    {
+      "id": "B2WG",
+      "lat": 31.2208466,
+      "lon": 121.4784338,
+      "name": "老西门",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "E4A7",
+      "lat": 31.2168438,
+      "lon": 121.4540097,
+      "name": "陕西南路",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "SJJZ",
+      "lat": 31.2299254,
+      "lon": 121.4828695,
+      "name": "豫园",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "DTFA",
+      "lat": 31.2155299,
+      "lon": 121.4557387,
+      "name": "上海大戏院",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "BN6M",
+      "lat": 31.2365768,
+      "lon": 121.5030405,
+      "name": "上海环球金融中心",
+      "owner": "cyan",
+      "shield": 100
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "teams": {
+    "amber": {
+      "fields": 0,
+      "links": 0,
+      "mu": 0,
+      "players": 0,
+      "portals": 0
+    },
+    "cyan": {
+      "fields": 2,
+      "links": 5,
+      "mu": 107366,
+      "players": 2,
+      "portals": 5
+    }
+  },
+  "updated": 1796375160
+}

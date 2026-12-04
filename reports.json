@@ -2,6 +2,14 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796360400,
+      "kind": "capture",
+      "portals": [
+        "BN6M"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1796342400,
       "kind": "field",
       "portals": [
