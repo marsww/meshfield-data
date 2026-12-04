@@ -2,6 +2,25 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796342400,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "E4A7",
+        "SJJZ"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796342400,
+      "kind": "link",
+      "portals": [
+        "SJJZ",
+        "E4A7"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1796338800,
       "kind": "field",
       "portals": [
