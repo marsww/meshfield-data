@@ -19,16 +19,6 @@
     },
     {
       "hour": 1796374800,
-      "kind": "field",
-      "portals": [
-        "B2WG",
-        "SJJZ",
-        "BN6M"
-      ],
-      "team": "cyan"
-    },
-    {
-      "hour": 1796374800,
       "kind": "link",
       "portals": [
         "3WDC",
@@ -60,15 +50,6 @@
       "portals": [
         "SJJZ",
         "3WDC"
-      ],
-      "team": "cyan"
-    },
-    {
-      "hour": 1796374800,
-      "kind": "link",
-      "portals": [
-        "SJJZ",
-        "BN6M"
       ],
       "team": "cyan"
     },
