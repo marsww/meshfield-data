@@ -1,5 +1,5 @@
 {
-  "events": 136,
+  "events": 143,
   "fields": [
     {
       "mu": 89919,
@@ -48,8 +48,13 @@
       "owner": "cyan"
     },
     {
-      "a": 4,
+      "a": 5,
       "b": 0,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 5,
       "owner": "cyan"
     }
   ],
@@ -87,6 +92,14 @@
       "shield": 100
     },
     {
+      "id": "6KET",
+      "lat": 31.2357628,
+      "lon": 121.5014925,
+      "name": "上海观复博物馆",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
       "id": "BN6M",
       "lat": 31.2365768,
       "lon": 121.5030405,
@@ -111,11 +124,11 @@
     },
     "cyan": {
       "fields": 2,
-      "links": 6,
-      "mu": 107366,
+      "links": 7,
+      "mu": 107416,
       "players": 2,
-      "portals": 5
+      "portals": 6
     }
   },
-  "updated": 1796375763
+  "updated": 1796376365
 }
