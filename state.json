@@ -1,5 +1,5 @@
 {
-  "events": 143,
+  "events": 148,
   "fields": [
     {
       "mu": 89919,
@@ -16,7 +16,7 @@
       "v": [
         0,
         1,
-        3
+        4
       ]
     }
   ],
@@ -33,13 +33,13 @@
       "owner": "cyan"
     },
     {
-      "a": 3,
+      "a": 4,
       "b": 1,
       "owner": "cyan"
     },
     {
       "a": 0,
-      "b": 3,
+      "b": 4,
       "owner": "cyan"
     },
     {
@@ -48,12 +48,17 @@
       "owner": "cyan"
     },
     {
-      "a": 5,
+      "a": 6,
       "b": 0,
       "owner": "cyan"
     },
     {
-      "a": 4,
+      "a": 5,
+      "b": 6,
+      "owner": "cyan"
+    },
+    {
+      "a": 3,
       "b": 5,
       "owner": "cyan"
     }
@@ -80,6 +85,14 @@
       "lat": 31.2299254,
       "lon": 121.4828695,
       "name": "豫园",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "3WDC",
+      "lat": 31.2369216,
+      "lon": 121.4979194,
+      "name": "陆家嘴",
       "owner": "cyan",
       "shield": 100
     },
@@ -124,11 +137,11 @@
     },
     "cyan": {
       "fields": 2,
-      "links": 7,
-      "mu": 107416,
+      "links": 8,
+      "mu": 107466,
       "players": 2,
-      "portals": 6
+      "portals": 7
     }
   },
-  "updated": 1796376365
+  "updated": 1796376967
 }
