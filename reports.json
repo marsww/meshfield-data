@@ -2,6 +2,90 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796436000,
+      "kind": "capture",
+      "portals": [
+        "G6ZC"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "E4A7",
+        "G6ZC"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "G6ZC",
+        "BN6M"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "G6ZC",
+        "DTFA"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "field",
+      "portals": [
+        "E4A7",
+        "G6ZC",
+        "DTFA"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "link",
+      "portals": [
+        "G6ZC",
+        "B2WG"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "link",
+      "portals": [
+        "G6ZC",
+        "BN6M"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "link",
+      "portals": [
+        "G6ZC",
+        "DTFA"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796436000,
+      "kind": "link",
+      "portals": [
+        "G6ZC",
+        "E4A7"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1796374800,
       "kind": "capture",
       "portals": [
