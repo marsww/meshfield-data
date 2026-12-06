@@ -1,40 +1,53 @@
 {
-  "events": 278,
+  "events": 285,
   "fields": [],
   "format": 1,
   "links": [
     {
-      "a": 8,
-      "b": 2,
-      "owner": "cyan"
-    },
-    {
-      "a": 3,
-      "b": 2,
-      "owner": "cyan"
-    },
-    {
       "a": 9,
+      "b": 3,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 3,
+      "owner": "cyan"
+    },
+    {
+      "a": 10,
+      "b": 11,
+      "owner": "cyan"
+    },
+    {
+      "a": 5,
       "b": 10,
       "owner": "cyan"
     },
     {
       "a": 4,
-      "b": 9,
+      "b": 5,
       "owner": "cyan"
     },
     {
-      "a": 3,
+      "a": 12,
       "b": 4,
       "owner": "cyan"
     },
     {
-      "a": 1,
-      "b": 0,
+      "a": 2,
+      "b": 1,
       "owner": "amber"
     }
   ],
   "portals": [
+    {
+      "id": "TSP3",
+      "lat": 31.2415862,
+      "lon": 121.4953624,
+      "name": "上海城市历史发展陈列馆",
+      "owner": "amber",
+      "shield": 100
+    },
     {
       "id": "5DMN",
       "lat": 31.2138544,
@@ -122,6 +135,14 @@
       "name": "上海环球金融中心",
       "owner": "cyan",
       "shield": 100
+    },
+    {
+      "id": "A97J",
+      "lat": 31.2519859,
+      "lon": 121.4717898,
+      "name": "上海铁路博物馆",
+      "owner": "cyan",
+      "shield": 100
     }
   ],
   "season": {
@@ -134,17 +155,17 @@
     "amber": {
       "fields": 0,
       "links": 1,
-      "mu": 250,
-      "players": 3,
-      "portals": 5
+      "mu": 300,
+      "players": 4,
+      "portals": 6
     },
     "cyan": {
       "fields": 0,
-      "links": 5,
-      "mu": 300,
-      "players": 3,
-      "portals": 6
+      "links": 6,
+      "mu": 350,
+      "players": 2,
+      "portals": 7
     }
   },
-  "updated": 1796554374
+  "updated": 1796560382
 }

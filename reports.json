@@ -99,6 +99,23 @@
       "team": "amber"
     },
     {
+      "hour": 1796522400,
+      "kind": "capture",
+      "portals": [
+        "A97J"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1796522400,
+      "kind": "link",
+      "portals": [
+        "A97J",
+        "SJJZ"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1796436000,
       "kind": "capture",
       "portals": [
