@@ -2,6 +2,55 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796551200,
+      "kind": "attack",
+      "portals": [
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796551200,
+      "kind": "attack",
+      "portals": [
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796551200,
+      "kind": "attack",
+      "portals": [
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796551200,
+      "kind": "capture",
+      "portals": [
+        "5DMN"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796551200,
+      "kind": "capture",
+      "portals": [
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796551200,
+      "kind": "link",
+      "portals": [
+        "B2WG",
+        "5DMN"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796540400,
       "kind": "capture",
       "portals": [
