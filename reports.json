@@ -2,6 +2,38 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796529600,
+      "kind": "attack",
+      "portals": [
+        "G6ZC"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796529600,
+      "kind": "attack",
+      "portals": [
+        "G6ZC"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796529600,
+      "kind": "attack",
+      "portals": [
+        "G6ZC"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796529600,
+      "kind": "capture",
+      "portals": [
+        "G6ZC"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796522400,
       "kind": "capture",
       "portals": [
