@@ -2,6 +2,14 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796540400,
+      "kind": "capture",
+      "portals": [
+        "RHBH"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796529600,
       "kind": "attack",
       "portals": [
