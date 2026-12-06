@@ -2,6 +2,14 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796558400,
+      "kind": "capture",
+      "portals": [
+        "TSP3"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796551200,
       "kind": "attack",
       "portals": [
