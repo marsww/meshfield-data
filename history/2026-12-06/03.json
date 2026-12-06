@@ -1,0 +1,224 @@
+{
+  "events": 199,
+  "fields": [
+    {
+      "mu": 89919,
+      "owner": "cyan",
+      "v": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "mu": 425836,
+      "owner": "cyan",
+      "v": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "mu": 17197,
+      "owner": "cyan",
+      "v": [
+        0,
+        1,
+        6
+      ]
+    },
+    {
+      "mu": 402633,
+      "owner": "cyan",
+      "v": [
+        0,
+        4,
+        6
+      ]
+    },
+    {
+      "mu": 479813,
+      "owner": "cyan",
+      "v": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "mu": 6006,
+      "owner": "cyan",
+      "v": [
+        1,
+        4,
+        6
+      ]
+    }
+  ],
+  "format": 1,
+  "links": [
+    {
+      "a": 0,
+      "b": 2,
+      "owner": "cyan"
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "owner": "cyan"
+    },
+    {
+      "a": 6,
+      "b": 1,
+      "owner": "cyan"
+    },
+    {
+      "a": 0,
+      "b": 6,
+      "owner": "cyan"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "owner": "cyan"
+    },
+    {
+      "a": 8,
+      "b": 0,
+      "owner": "cyan"
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "owner": "cyan"
+    },
+    {
+      "a": 3,
+      "b": 7,
+      "owner": "cyan"
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 6,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 0,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 8,
+      "owner": "cyan"
+    }
+  ],
+  "portals": [
+    {
+      "id": "B2WG",
+      "lat": 31.2208466,
+      "lon": 121.4784338,
+      "name": "老西门",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "E4A7",
+      "lat": 31.2168438,
+      "lon": 121.4540097,
+      "name": "陕西南路",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "SJJZ",
+      "lat": 31.2299254,
+      "lon": 121.4828695,
+      "name": "豫园",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "3WDC",
+      "lat": 31.2369216,
+      "lon": 121.4979194,
+      "name": "陆家嘴",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "G6ZC",
+      "lat": 31.1829157,
+      "lon": 121.4882893,
+      "name": "外星公园",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "4R4Y",
+      "lat": 31.2036065,
+      "lon": 121.4851146,
+      "name": "西藏南路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "DTFA",
+      "lat": 31.2155299,
+      "lon": 121.4557387,
+      "name": "上海大戏院",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "6KET",
+      "lat": 31.2357628,
+      "lon": 121.5014925,
+      "name": "上海观复博物馆",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "BN6M",
+      "lat": 31.2365768,
+      "lon": 121.5030405,
+      "name": "上海环球金融中心",
+      "owner": "cyan",
+      "shield": 100
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "teams": {
+    "amber": {
+      "fields": 0,
+      "links": 0,
+      "mu": 50,
+      "players": 1,
+      "portals": 1
+    },
+    "cyan": {
+      "fields": 6,
+      "links": 13,
+      "mu": 1421804,
+      "players": 3,
+      "portals": 8
+    }
+  },
+  "updated": 1796524909
+}
