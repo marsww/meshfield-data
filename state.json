@@ -1,5 +1,5 @@
 {
-  "events": 268,
+  "events": 272,
   "fields": [],
   "format": 1,
   "links": [
@@ -27,6 +27,11 @@
       "a": 3,
       "b": 4,
       "owner": "cyan"
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "owner": "amber"
     }
   ],
   "portals": [
@@ -128,7 +133,7 @@
   "teams": {
     "amber": {
       "fields": 0,
-      "links": 0,
+      "links": 1,
       "mu": 250,
       "players": 3,
       "portals": 5
@@ -141,5 +146,5 @@
       "portals": 6
     }
   },
-  "updated": 1796551966
+  "updated": 1796552568
 }
