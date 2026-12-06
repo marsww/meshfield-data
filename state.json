@@ -1,5 +1,5 @@
 {
-  "events": 179,
+  "events": 183,
   "fields": [
     {
       "mu": 89919,
@@ -147,7 +147,7 @@
       "lon": 121.4828695,
       "name": "豫园",
       "owner": "cyan",
-      "shield": 100
+      "shield": 30
     },
     {
       "id": "3WDC",
@@ -201,16 +201,16 @@
       "fields": 0,
       "links": 0,
       "mu": 0,
-      "players": 0,
+      "players": 1,
       "portals": 0
     },
     "cyan": {
       "fields": 6,
       "links": 13,
       "mu": 1421804,
-      "players": 2,
+      "players": 1,
       "portals": 8
     }
   },
-  "updated": 1796519690
+  "updated": 1796520293
 }
