@@ -1,5 +1,5 @@
 {
-  "events": 227,
+  "events": 234,
   "fields": [
     {
       "mu": 89919,
@@ -16,7 +16,7 @@
       "v": [
         0,
         1,
-        6
+        7
       ]
     }
   ],
@@ -33,13 +33,13 @@
       "owner": "cyan"
     },
     {
-      "a": 6,
+      "a": 7,
       "b": 1,
       "owner": "cyan"
     },
     {
       "a": 0,
-      "b": 6,
+      "b": 7,
       "owner": "cyan"
     },
     {
@@ -48,18 +48,18 @@
       "owner": "cyan"
     },
     {
-      "a": 8,
+      "a": 9,
       "b": 0,
       "owner": "cyan"
     },
     {
-      "a": 7,
-      "b": 8,
+      "a": 8,
+      "b": 9,
       "owner": "cyan"
     },
     {
       "a": 3,
-      "b": 7,
+      "b": 8,
       "owner": "cyan"
     },
     {
@@ -110,6 +110,14 @@
       "shield": 100
     },
     {
+      "id": "RHBH",
+      "lat": 31.1805254,
+      "lon": 121.4903049,
+      "name": "耀华路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
       "id": "4R4Y",
       "lat": 31.2036065,
       "lon": 121.4851146,
@@ -152,9 +160,9 @@
     "amber": {
       "fields": 0,
       "links": 0,
-      "mu": 100,
+      "mu": 150,
       "players": 2,
-      "portals": 2
+      "portals": 3
     },
     "cyan": {
       "fields": 2,
@@ -164,5 +172,5 @@
       "portals": 7
     }
   },
-  "updated": 1796540540
+  "updated": 1796541142
 }
