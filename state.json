@@ -1,80 +1,49 @@
 {
-  "events": 260,
-  "fields": [
-    {
-      "mu": 89919,
-      "owner": "cyan",
-      "v": [
-        0,
-        1,
-        2
-      ]
-    },
-    {
-      "mu": 17197,
-      "owner": "cyan",
-      "v": [
-        0,
-        1,
-        7
-      ]
-    }
-  ],
+  "events": 268,
+  "fields": [],
   "format": 1,
   "links": [
     {
-      "a": 0,
+      "a": 8,
       "b": 2,
       "owner": "cyan"
     },
     {
-      "a": 1,
-      "b": 0,
-      "owner": "cyan"
-    },
-    {
-      "a": 7,
-      "b": 1,
-      "owner": "cyan"
-    },
-    {
-      "a": 0,
-      "b": 7,
-      "owner": "cyan"
-    },
-    {
-      "a": 2,
-      "b": 1,
+      "a": 3,
+      "b": 2,
       "owner": "cyan"
     },
     {
       "a": 9,
-      "b": 0,
+      "b": 10,
       "owner": "cyan"
     },
     {
-      "a": 8,
+      "a": 4,
       "b": 9,
       "owner": "cyan"
     },
     {
       "a": 3,
-      "b": 8,
-      "owner": "cyan"
-    },
-    {
-      "a": 2,
-      "b": 3,
+      "b": 4,
       "owner": "cyan"
     }
   ],
   "portals": [
     {
+      "id": "5DMN",
+      "lat": 31.2138544,
+      "lon": 121.4814802,
+      "name": "陆家浜路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
       "id": "B2WG",
       "lat": 31.2208466,
       "lon": 121.4784338,
       "name": "老西门",
-      "owner": "cyan",
+      "owner": "amber",
       "shield": 100
     },
     {
@@ -160,17 +129,17 @@
     "amber": {
       "fields": 0,
       "links": 0,
-      "mu": 150,
+      "mu": 250,
       "players": 3,
-      "portals": 3
+      "portals": 5
     },
     "cyan": {
-      "fields": 2,
-      "links": 9,
-      "mu": 107466,
+      "fields": 0,
+      "links": 5,
+      "mu": 300,
       "players": 3,
-      "portals": 7
+      "portals": 6
     }
   },
-  "updated": 1796551363
+  "updated": 1796551966
 }
