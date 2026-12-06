@@ -1,5 +1,5 @@
 {
-  "events": 204,
+  "events": 210,
   "fields": [
     {
       "mu": 89919,
@@ -11,47 +11,11 @@
       ]
     },
     {
-      "mu": 425836,
-      "owner": "cyan",
-      "v": [
-        0,
-        1,
-        4
-      ]
-    },
-    {
       "mu": 17197,
       "owner": "cyan",
       "v": [
         0,
         1,
-        6
-      ]
-    },
-    {
-      "mu": 402633,
-      "owner": "cyan",
-      "v": [
-        0,
-        4,
-        6
-      ]
-    },
-    {
-      "mu": 479813,
-      "owner": "cyan",
-      "v": [
-        0,
-        4,
-        8
-      ]
-    },
-    {
-      "mu": 6006,
-      "owner": "cyan",
-      "v": [
-        1,
-        4,
         6
       ]
     }
@@ -102,26 +66,6 @@
       "a": 2,
       "b": 3,
       "owner": "cyan"
-    },
-    {
-      "a": 4,
-      "b": 6,
-      "owner": "cyan"
-    },
-    {
-      "a": 4,
-      "b": 0,
-      "owner": "cyan"
-    },
-    {
-      "a": 4,
-      "b": 1,
-      "owner": "cyan"
-    },
-    {
-      "a": 4,
-      "b": 8,
-      "owner": "cyan"
     }
   ],
   "portals": [
@@ -162,7 +106,7 @@
       "lat": 31.1829157,
       "lon": 121.4882893,
       "name": "外星公园",
-      "owner": "cyan",
+      "owner": "amber",
       "shield": 100
     },
     {
@@ -208,17 +152,17 @@
     "amber": {
       "fields": 0,
       "links": 0,
-      "mu": 50,
+      "mu": 100,
       "players": 1,
-      "portals": 1
+      "portals": 2
     },
     "cyan": {
-      "fields": 6,
-      "links": 13,
-      "mu": 1421804,
+      "fields": 2,
+      "links": 9,
+      "mu": 107466,
       "players": 3,
-      "portals": 8
+      "portals": 7
     }
   },
-  "updated": 1796532119
+  "updated": 1796532721
 }
