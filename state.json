@@ -1,5 +1,5 @@
 {
-  "events": 245,
+  "events": 253,
   "fields": [
     {
       "mu": 89919,
@@ -161,7 +161,7 @@
       "fields": 0,
       "links": 0,
       "mu": 150,
-      "players": 2,
+      "players": 3,
       "portals": 3
     },
     "cyan": {
@@ -172,5 +172,5 @@
       "portals": 7
     }
   },
-  "updated": 1796542347
+  "updated": 1796545353
 }
