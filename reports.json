@@ -2,6 +2,14 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796601600,
+      "kind": "attack",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796558400,
       "kind": "capture",
       "portals": [
