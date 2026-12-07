@@ -1,13 +1,8 @@
 {
-  "events": 356,
+  "events": 363,
   "fields": [],
   "format": 1,
   "links": [
-    {
-      "a": 9,
-      "b": 3,
-      "owner": "cyan"
-    },
     {
       "a": 4,
       "b": 3,
@@ -36,6 +31,11 @@
     {
       "a": 2,
       "b": 1,
+      "owner": "amber"
+    },
+    {
+      "a": 9,
+      "b": 2,
       "owner": "amber"
     }
   ],
@@ -117,8 +117,8 @@
       "lat": 31.2155299,
       "lon": 121.4557387,
       "name": "上海大戏院",
-      "owner": "cyan",
-      "shield": 10
+      "owner": "amber",
+      "shield": 100
     },
     {
       "id": "6KET",
@@ -152,25 +152,25 @@
     "start": null
   },
   "season_score": {
-    "amber": 2322,
-    "at": 1796643873,
-    "cyan": 2709
+    "amber": 2373,
+    "at": 1796644476,
+    "cyan": 2767
   },
   "teams": {
     "amber": {
       "fields": 0,
-      "links": 1,
-      "mu": 300,
+      "links": 2,
+      "mu": 350,
       "players": 4,
-      "portals": 6
+      "portals": 7
     },
     "cyan": {
       "fields": 0,
-      "links": 6,
-      "mu": 350,
+      "links": 5,
+      "mu": 300,
       "players": 2,
-      "portals": 7
+      "portals": 6
     }
   },
-  "updated": 1796643873
+  "updated": 1796644476
 }
