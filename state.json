@@ -1,5 +1,5 @@
 {
-  "events": 352,
+  "events": 356,
   "fields": [],
   "format": 1,
   "links": [
@@ -118,7 +118,7 @@
       "lon": 121.4557387,
       "name": "上海大戏院",
       "owner": "cyan",
-      "shield": 40
+      "shield": 10
     },
     {
       "id": "6KET",
@@ -152,9 +152,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 2272,
-    "at": 1796643271,
-    "cyan": 2651
+    "amber": 2322,
+    "at": 1796643873,
+    "cyan": 2709
   },
   "teams": {
     "amber": {
@@ -172,5 +172,5 @@
       "portals": 7
     }
   },
-  "updated": 1796643271
+  "updated": 1796643873
 }
