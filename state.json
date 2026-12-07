@@ -1,5 +1,5 @@
 {
-  "events": 327,
+  "events": 331,
   "fields": [],
   "format": 1,
   "links": [
@@ -152,9 +152,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 1721,
-    "at": 1796636653,
-    "cyan": 2007
+    "amber": 1771,
+    "at": 1796637255,
+    "cyan": 2066
   },
   "teams": {
     "amber": {
@@ -172,5 +172,5 @@
       "portals": 7
     }
   },
-  "updated": 1796636653
+  "updated": 1796637255
 }
