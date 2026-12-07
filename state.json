@@ -151,6 +151,7 @@
     "ranked": false,
     "start": null
   },
+  "season_score": null,
   "teams": {
     "amber": {
       "fields": 0,
