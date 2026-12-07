@@ -2,6 +2,115 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "attack",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "capture",
+      "portals": [
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "capture",
+      "portals": [
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "E4A7",
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "link",
+      "portals": [
+        "DTFA",
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "link",
+      "portals": [
+        "E4A7",
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796641200,
+      "kind": "link",
+      "portals": [
+        "E4A7",
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796601600,
       "kind": "attack",
       "portals": [
