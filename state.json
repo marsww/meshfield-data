@@ -152,8 +152,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 5064,
-    "cyan": 40953270
+    "amber": 0,
+    "at": 1796616000,
+    "cyan": 0
   },
   "teams": {
     "amber": {
