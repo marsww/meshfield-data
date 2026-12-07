@@ -1,5 +1,5 @@
 {
-  "events": 289,
+  "events": 291,
   "fields": [],
   "format": 1,
   "links": [
@@ -70,7 +70,7 @@
       "lon": 121.4540097,
       "name": "陕西南路",
       "owner": "cyan",
-      "shield": 100
+      "shield": 65
     },
     {
       "id": "SJJZ",
@@ -167,5 +167,5 @@
       "portals": 7
     }
   },
-  "updated": 1796600618
+  "updated": 1796601821
 }
