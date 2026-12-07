@@ -1,5 +1,5 @@
 {
-  "events": 339,
+  "events": 343,
   "fields": [],
   "format": 1,
   "links": [
@@ -70,7 +70,7 @@
       "lon": 121.4540097,
       "name": "陕西南路",
       "owner": "cyan",
-      "shield": 65
+      "shield": 40
     },
     {
       "id": "SJJZ",
@@ -152,9 +152,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 2172,
-    "at": 1796642065,
-    "cyan": 2534
+    "amber": 2222,
+    "at": 1796642668,
+    "cyan": 2592
   },
   "teams": {
     "amber": {
@@ -172,5 +172,5 @@
       "portals": 7
     }
   },
-  "updated": 1796642065
+  "updated": 1796642668
 }
