@@ -1,0 +1,191 @@
+{
+  "events": 380,
+  "fields": [
+    {
+      "mu": 444,
+      "owner": "amber",
+      "v": [
+        2,
+        3,
+        9
+      ]
+    }
+  ],
+  "format": 1,
+  "links": [
+    {
+      "a": 10,
+      "b": 11,
+      "owner": "cyan"
+    },
+    {
+      "a": 5,
+      "b": 10,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "owner": "cyan"
+    },
+    {
+      "a": 12,
+      "b": 4,
+      "owner": "cyan"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "owner": "amber"
+    },
+    {
+      "a": 9,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "owner": "amber"
+    }
+  ],
+  "portals": [
+    {
+      "id": "TSP3",
+      "lat": 31.2415862,
+      "lon": 121.4953624,
+      "name": "上海城市历史发展陈列馆",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "5DMN",
+      "lat": 31.2138544,
+      "lon": 121.4814802,
+      "name": "陆家浜路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "B2WG",
+      "lat": 31.2208466,
+      "lon": 121.4784338,
+      "name": "老西门",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "E4A7",
+      "lat": 31.2168438,
+      "lon": 121.4540097,
+      "name": "陕西南路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "SJJZ",
+      "lat": 31.2299254,
+      "lon": 121.4828695,
+      "name": "豫园",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "3WDC",
+      "lat": 31.2369216,
+      "lon": 121.4979194,
+      "name": "陆家嘴",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "G6ZC",
+      "lat": 31.1829157,
+      "lon": 121.4882893,
+      "name": "外星公园",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "RHBH",
+      "lat": 31.1805254,
+      "lon": 121.4903049,
+      "name": "耀华路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "4R4Y",
+      "lat": 31.2036065,
+      "lon": 121.4851146,
+      "name": "西藏南路",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "DTFA",
+      "lat": 31.2155299,
+      "lon": 121.4557387,
+      "name": "上海大戏院",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
+      "id": "6KET",
+      "lat": 31.2357628,
+      "lon": 121.5014925,
+      "name": "上海观复博物馆",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "BN6M",
+      "lat": 31.2365768,
+      "lon": 121.5030405,
+      "name": "上海环球金融中心",
+      "owner": "cyan",
+      "shield": 100
+    },
+    {
+      "id": "A97J",
+      "lat": 31.2519859,
+      "lon": 121.4717898,
+      "name": "上海铁路博物馆",
+      "owner": "cyan",
+      "shield": 100
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "season_score": {
+    "amber": 4315,
+    "at": 1796652892,
+    "cyan": 3354
+  },
+  "teams": {
+    "amber": {
+      "fields": 1,
+      "links": 4,
+      "mu": 844,
+      "players": 4,
+      "portals": 8
+    },
+    "cyan": {
+      "fields": 0,
+      "links": 4,
+      "mu": 250,
+      "players": 2,
+      "portals": 5
+    }
+  },
+  "updated": 1796652892
+}
