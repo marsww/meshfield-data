@@ -1,13 +1,18 @@
 {
-  "events": 363,
-  "fields": [],
+  "events": 372,
+  "fields": [
+    {
+      "mu": 444,
+      "owner": "amber",
+      "v": [
+        2,
+        3,
+        9
+      ]
+    }
+  ],
   "format": 1,
   "links": [
-    {
-      "a": 4,
-      "b": 3,
-      "owner": "cyan"
-    },
     {
       "a": 10,
       "b": 11,
@@ -35,6 +40,16 @@
     },
     {
       "a": 9,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
       "b": 2,
       "owner": "amber"
     }
@@ -69,8 +84,8 @@
       "lat": 31.2168438,
       "lon": 121.4540097,
       "name": "陕西南路",
-      "owner": "cyan",
-      "shield": 15
+      "owner": "amber",
+      "shield": 100
     },
     {
       "id": "SJJZ",
@@ -152,25 +167,25 @@
     "start": null
   },
   "season_score": {
-    "amber": 2373,
-    "at": 1796644476,
-    "cyan": 2767
+    "amber": 2483,
+    "at": 1796645078,
+    "cyan": 2812
   },
   "teams": {
     "amber": {
-      "fields": 0,
-      "links": 2,
-      "mu": 350,
+      "fields": 1,
+      "links": 4,
+      "mu": 844,
       "players": 4,
-      "portals": 7
+      "portals": 8
     },
     "cyan": {
       "fields": 0,
-      "links": 5,
-      "mu": 300,
+      "links": 4,
+      "mu": 250,
       "players": 2,
-      "portals": 6
+      "portals": 5
     }
   },
-  "updated": 1796644476
+  "updated": 1796645078
 }
