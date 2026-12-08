@@ -2,6 +2,42 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796731200,
+      "kind": "capture",
+      "portals": [
+        "GBMS"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796731200,
+      "kind": "field",
+      "portals": [
+        "B2WG",
+        "E4A7",
+        "GBMS"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796731200,
+      "kind": "link",
+      "portals": [
+        "GBMS",
+        "B2WG"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796731200,
+      "kind": "link",
+      "portals": [
+        "GBMS",
+        "E4A7"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796641200,
       "kind": "attack",
       "portals": [
