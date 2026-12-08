@@ -1,26 +1,35 @@
 {
-  "events": 413,
+  "events": 421,
   "fields": [
+    {
+      "mu": 440,
+      "owner": "amber",
+      "v": [
+        2,
+        3,
+        6
+      ]
+    },
     {
       "mu": 444,
       "owner": "amber",
       "v": [
         2,
         3,
-        9
+        10
       ]
     }
   ],
   "format": 1,
   "links": [
     {
-      "a": 10,
-      "b": 11,
+      "a": 11,
+      "b": 12,
       "owner": "cyan"
     },
     {
       "a": 5,
-      "b": 10,
+      "b": 11,
       "owner": "cyan"
     },
     {
@@ -29,7 +38,7 @@
       "owner": "cyan"
     },
     {
-      "a": 12,
+      "a": 13,
       "b": 4,
       "owner": "cyan"
     },
@@ -39,18 +48,28 @@
       "owner": "amber"
     },
     {
-      "a": 9,
+      "a": 10,
       "b": 2,
       "owner": "amber"
     },
     {
       "a": 3,
-      "b": 9,
+      "b": 10,
       "owner": "amber"
     },
     {
       "a": 3,
       "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 6,
+      "b": 3,
       "owner": "amber"
     }
   ],
@@ -102,6 +121,14 @@
       "name": "陆家嘴",
       "owner": "cyan",
       "shield": 85
+    },
+    {
+      "id": "GBMS",
+      "lat": 31.2185319,
+      "lon": 121.4548311,
+      "name": "肆笑喜剧",
+      "owner": "amber",
+      "shield": 100
     },
     {
       "id": "G6ZC",
@@ -167,17 +194,17 @@
     "start": null
   },
   "season_score": {
-    "amber": 22904,
-    "at": 1796732179,
-    "cyan": 8861
+    "amber": 23114,
+    "at": 1796732782,
+    "cyan": 8902
   },
   "teams": {
     "amber": {
-      "fields": 1,
-      "links": 4,
-      "mu": 844,
+      "fields": 2,
+      "links": 6,
+      "mu": 1334,
       "players": 4,
-      "portals": 8
+      "portals": 9
     },
     "cyan": {
       "fields": 0,
@@ -187,5 +214,5 @@
       "portals": 5
     }
   },
-  "updated": 1796732179
+  "updated": 1796732782
 }
