@@ -1,5 +1,5 @@
 {
-  "events": 454,
+  "events": 457,
   "fields": [
     {
       "mu": 655,
@@ -152,7 +152,7 @@
       "lon": 121.4548311,
       "name": "肆笑喜剧",
       "owner": "amber",
-      "shield": 85
+      "shield": 100
     },
     {
       "id": "G6ZC",
@@ -226,9 +226,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 55183,
-    "at": 1796819149,
-    "cyan": 14900
+    "amber": 58926,
+    "at": 1796825757,
+    "cyan": 15359
   },
   "teams": {
     "amber": {
@@ -246,5 +246,5 @@
       "portals": 5
     }
   },
-  "updated": 1796819149
+  "updated": 1796825757
 }
