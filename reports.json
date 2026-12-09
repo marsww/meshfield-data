@@ -2,6 +2,51 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796817600,
+      "kind": "capture",
+      "portals": [
+        "G66E"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796817600,
+      "kind": "field",
+      "portals": [
+        "5DMN",
+        "B2WG",
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796817600,
+      "kind": "link",
+      "portals": [
+        "4R4Y",
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796817600,
+      "kind": "link",
+      "portals": [
+        "4R4Y",
+        "G66E"
+      ],
+      "team": "amber"
+    },
+    {
+      "hour": 1796817600,
+      "kind": "link",
+      "portals": [
+        "5DMN",
+        "DTFA"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796731200,
       "kind": "capture",
       "portals": [
