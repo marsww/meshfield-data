@@ -1,5 +1,5 @@
 {
-  "events": 441,
+  "events": 445,
   "fields": [
     {
       "mu": 440,
@@ -16,20 +16,20 @@
       "v": [
         2,
         3,
-        10
+        11
       ]
     }
   ],
   "format": 1,
   "links": [
     {
-      "a": 11,
-      "b": 12,
+      "a": 12,
+      "b": 13,
       "owner": "cyan"
     },
     {
       "a": 5,
-      "b": 11,
+      "b": 12,
       "owner": "cyan"
     },
     {
@@ -38,7 +38,7 @@
       "owner": "cyan"
     },
     {
-      "a": 13,
+      "a": 14,
       "b": 4,
       "owner": "cyan"
     },
@@ -48,13 +48,13 @@
       "owner": "amber"
     },
     {
-      "a": 10,
+      "a": 11,
       "b": 2,
       "owner": "amber"
     },
     {
       "a": 3,
-      "b": 10,
+      "b": 11,
       "owner": "amber"
     },
     {
@@ -139,6 +139,14 @@
       "shield": 70
     },
     {
+      "id": "G66E",
+      "lat": 31.1920603,
+      "lon": 121.4912387,
+      "name": "亩中山水园",
+      "owner": "amber",
+      "shield": 100
+    },
+    {
       "id": "RHBH",
       "lat": 31.1805254,
       "lon": 121.4903049,
@@ -194,17 +202,17 @@
     "start": null
   },
   "season_score": {
-    "amber": 54671,
-    "at": 1796817944,
-    "cyan": 14816
+    "amber": 54896,
+    "at": 1796818546,
+    "cyan": 14858
   },
   "teams": {
     "amber": {
       "fields": 2,
       "links": 6,
-      "mu": 1334,
+      "mu": 1384,
       "players": 4,
-      "portals": 9
+      "portals": 10
     },
     "cyan": {
       "fields": 0,
@@ -214,5 +222,5 @@
       "portals": 5
     }
   },
-  "updated": 1796817944
+  "updated": 1796818546
 }
