@@ -104,7 +104,7 @@
       "lon": 121.4953624,
       "name": "上海城市历史发展陈列馆",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "5DMN",
@@ -112,7 +112,7 @@
       "lon": 121.4814802,
       "name": "陆家浜路",
       "owner": "amber",
-      "shield": 95
+      "shield": 80
     },
     {
       "id": "B2WG",
@@ -120,7 +120,7 @@
       "lon": 121.4784338,
       "name": "老西门",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "E4A7",
@@ -136,7 +136,7 @@
       "lon": 121.4828695,
       "name": "豫园",
       "owner": "cyan",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "3WDC",
@@ -144,7 +144,7 @@
       "lon": 121.4979194,
       "name": "陆家嘴",
       "owner": "cyan",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "GBMS",
@@ -160,7 +160,7 @@
       "lon": 121.4882893,
       "name": "外星公园",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "G66E",
@@ -176,7 +176,7 @@
       "lon": 121.4903049,
       "name": "耀华路",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "4R4Y",
@@ -184,7 +184,7 @@
       "lon": 121.4851146,
       "name": "西藏南路",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "DTFA",
@@ -200,7 +200,7 @@
       "lon": 121.5014925,
       "name": "上海观复博物馆",
       "owner": "cyan",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "BN6M",
@@ -208,7 +208,7 @@
       "lon": 121.5030405,
       "name": "上海环球金融中心",
       "owner": "cyan",
-      "shield": 95
+      "shield": 80
     },
     {
       "id": "A97J",
@@ -216,7 +216,7 @@
       "lon": 121.4717898,
       "name": "上海铁路博物馆",
       "owner": "cyan",
-      "shield": 70
+      "shield": 55
     }
   ],
   "season": {
@@ -226,9 +226,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 80013,
-    "at": 1796862988,
-    "cyan": 17944
+    "amber": 87157,
+    "at": 1796875600,
+    "cyan": 18820
   },
   "teams": {
     "amber": {
@@ -246,5 +246,5 @@
       "portals": 5
     }
   },
-  "updated": 1796862988
+  "updated": 1796875600
 }
