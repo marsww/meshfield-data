@@ -1,5 +1,5 @@
 {
-  "events": 470,
+  "events": 473,
   "fields": [
     {
       "mu": 655,
@@ -217,6 +217,14 @@
       "name": "上海铁路博物馆",
       "owner": "cyan",
       "shield": 40
+    },
+    {
+      "id": "22S9",
+      "lat": 34.8406362,
+      "lon": 114.2560503,
+      "name": "开封北",
+      "owner": "amber",
+      "shield": 100
     }
   ],
   "season": {
@@ -226,17 +234,17 @@
     "start": null
   },
   "season_score": {
-    "amber": 138858,
-    "at": 1796966883,
-    "cyan": 25159
+    "amber": 139200,
+    "at": 1796967486,
+    "cyan": 25201
   },
   "teams": {
     "amber": {
       "fields": 3,
       "links": 9,
-      "mu": 2039,
+      "mu": 2089,
       "players": 4,
-      "portals": 10
+      "portals": 11
     },
     "cyan": {
       "fields": 0,
@@ -246,5 +254,5 @@
       "portals": 5
     }
   },
-  "updated": 1796966883
+  "updated": 1796967486
 }
