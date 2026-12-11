@@ -1,0 +1,258 @@
+{
+  "events": 475,
+  "fields": [
+    {
+      "mu": 655,
+      "owner": "amber",
+      "v": [
+        1,
+        2,
+        11
+      ]
+    },
+    {
+      "mu": 440,
+      "owner": "amber",
+      "v": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "mu": 444,
+      "owner": "amber",
+      "v": [
+        2,
+        3,
+        11
+      ]
+    }
+  ],
+  "format": 1,
+  "links": [
+    {
+      "a": 12,
+      "b": 13,
+      "owner": "cyan"
+    },
+    {
+      "a": 5,
+      "b": 12,
+      "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "owner": "cyan"
+    },
+    {
+      "a": 14,
+      "b": 4,
+      "owner": "cyan"
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "owner": "amber"
+    },
+    {
+      "a": 11,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
+      "b": 11,
+      "owner": "amber"
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 6,
+      "b": 2,
+      "owner": "amber"
+    },
+    {
+      "a": 6,
+      "b": 3,
+      "owner": "amber"
+    },
+    {
+      "a": 10,
+      "b": 11,
+      "owner": "amber"
+    },
+    {
+      "a": 10,
+      "b": 8,
+      "owner": "amber"
+    },
+    {
+      "a": 1,
+      "b": 11,
+      "owner": "amber"
+    }
+  ],
+  "portals": [
+    {
+      "id": "TSP3",
+      "lat": 31.2415862,
+      "lon": 121.4953624,
+      "name": "上海城市历史发展陈列馆",
+      "owner": "amber",
+      "shield": 40
+    },
+    {
+      "id": "5DMN",
+      "lat": 31.2138544,
+      "lon": 121.4814802,
+      "name": "陆家浜路",
+      "owner": "amber",
+      "shield": 65
+    },
+    {
+      "id": "B2WG",
+      "lat": 31.2208466,
+      "lon": 121.4784338,
+      "name": "老西门",
+      "owner": "amber",
+      "shield": 40
+    },
+    {
+      "id": "E4A7",
+      "lat": 31.2168438,
+      "lon": 121.4540097,
+      "name": "陕西南路",
+      "owner": "amber",
+      "shield": 55
+    },
+    {
+      "id": "SJJZ",
+      "lat": 31.2299254,
+      "lon": 121.4828695,
+      "name": "豫园",
+      "owner": "cyan",
+      "shield": 40
+    },
+    {
+      "id": "3WDC",
+      "lat": 31.2369216,
+      "lon": 121.4979194,
+      "name": "陆家嘴",
+      "owner": "cyan",
+      "shield": 40
+    },
+    {
+      "id": "GBMS",
+      "lat": 31.2185319,
+      "lon": 121.4548311,
+      "name": "肆笑喜剧",
+      "owner": "amber",
+      "shield": 85
+    },
+    {
+      "id": "G6ZC",
+      "lat": 31.1829157,
+      "lon": 121.4882893,
+      "name": "外星公园",
+      "owner": "amber",
+      "shield": 40
+    },
+    {
+      "id": "G66E",
+      "lat": 31.1920603,
+      "lon": 121.4912387,
+      "name": "亩中山水园",
+      "owner": "amber",
+      "shield": 85
+    },
+    {
+      "id": "RHBH",
+      "lat": 31.1805254,
+      "lon": 121.4903049,
+      "name": "耀华路",
+      "owner": "amber",
+      "shield": 40
+    },
+    {
+      "id": "4R4Y",
+      "lat": 31.2036065,
+      "lon": 121.4851146,
+      "name": "西藏南路",
+      "owner": "amber",
+      "shield": 40
+    },
+    {
+      "id": "DTFA",
+      "lat": 31.2155299,
+      "lon": 121.4557387,
+      "name": "上海大戏院",
+      "owner": "amber",
+      "shield": 55
+    },
+    {
+      "id": "6KET",
+      "lat": 31.2357628,
+      "lon": 121.5014925,
+      "name": "上海观复博物馆",
+      "owner": "cyan",
+      "shield": 40
+    },
+    {
+      "id": "BN6M",
+      "lat": 31.2365768,
+      "lon": 121.5030405,
+      "name": "上海环球金融中心",
+      "owner": "cyan",
+      "shield": 65
+    },
+    {
+      "id": "A97J",
+      "lat": 31.2519859,
+      "lon": 121.4717898,
+      "name": "上海铁路博物馆",
+      "owner": "cyan",
+      "shield": 40
+    },
+    {
+      "id": "22S9",
+      "lat": 34.8406362,
+      "lon": 114.2560503,
+      "name": "开封北",
+      "owner": "amber",
+      "shield": 100
+    }
+  ],
+  "season": {
+    "end": null,
+    "id": "global-dev-1",
+    "ranked": false,
+    "start": null
+  },
+  "season_score": {
+    "amber": 152441,
+    "at": 1796990303,
+    "cyan": 26786
+  },
+  "teams": {
+    "amber": {
+      "fields": 3,
+      "links": 9,
+      "mu": 2089,
+      "players": 4,
+      "portals": 11
+    },
+    "cyan": {
+      "fields": 0,
+      "links": 4,
+      "mu": 250,
+      "players": 3,
+      "portals": 5
+    }
+  },
+  "updated": 1796990303
+}
