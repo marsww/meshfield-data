@@ -2,6 +2,14 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1796965200,
+      "kind": "capture",
+      "portals": [
+        "22S9"
+      ],
+      "team": "amber"
+    },
+    {
       "hour": 1796817600,
       "kind": "capture",
       "portals": [
