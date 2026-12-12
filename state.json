@@ -1,5 +1,5 @@
 {
-  "events": 478,
+  "events": 469,
   "fields": [
     {
       "mu": 655,
@@ -208,7 +208,7 @@
       "lon": 121.5030405,
       "name": "上海环球金融中心",
       "owner": "cyan",
-      "shield": 50
+      "shield": 25
     },
     {
       "id": "A97J",
@@ -234,9 +234,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 203663,
-    "at": 1797078576,
-    "cyan": 32916
+    "amber": 205009,
+    "at": 1797080895,
+    "cyan": 33077
   },
   "teams": {
     "amber": {
@@ -254,5 +254,5 @@
       "portals": 5
     }
   },
-  "updated": 1797078576
+  "updated": 1797080895
 }
