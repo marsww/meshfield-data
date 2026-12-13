@@ -1,5 +1,5 @@
 {
-  "events": 492,
+  "events": 493,
   "fields": [
     {
       "mu": 655,
@@ -248,16 +248,16 @@
     "start": null
   },
   "season_score": {
-    "amber": 255023,
-    "at": 1797164491,
-    "cyan": 38882
+    "amber": 257359,
+    "at": 1797167496,
+    "cyan": 39091
   },
   "teams": {
     "amber": {
       "fields": 4,
       "links": 10,
       "mu": 2799,
-      "players": 4,
+      "players": 5,
       "portals": 11
     },
     "cyan": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797164491
+  "updated": 1797167496
 }
