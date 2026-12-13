@@ -1,5 +1,5 @@
 {
-  "events": 471,
+  "events": 472,
   "fields": [
     {
       "mu": 655,
@@ -224,7 +224,7 @@
       "lon": 114.2560503,
       "name": "开封北",
       "owner": "amber",
-      "shield": 85
+      "shield": 70
     }
   ],
   "season": {
@@ -234,9 +234,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 236366,
-    "at": 1797134933,
-    "cyan": 36830
+    "amber": 239575,
+    "at": 1797140462,
+    "cyan": 37214
   },
   "teams": {
     "amber": {
@@ -254,5 +254,5 @@
       "portals": 5
     }
   },
-  "updated": 1797134933
+  "updated": 1797140462
 }
