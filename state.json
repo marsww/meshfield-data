@@ -166,7 +166,7 @@
       "lon": 121.4548311,
       "name": "肆笑喜剧",
       "owner": "amber",
-      "shield": 80
+      "shield": 65
     },
     {
       "id": "G6ZC",
@@ -182,7 +182,7 @@
       "lon": 121.4912387,
       "name": "亩中山水园",
       "owner": "amber",
-      "shield": 55
+      "shield": 40
     },
     {
       "id": "RHBH",
@@ -248,9 +248,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 254088,
-    "at": 1797163289,
-    "cyan": 38799
+    "amber": 255023,
+    "at": 1797164491,
+    "cyan": 38882
   },
   "teams": {
     "amber": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797163289
+  "updated": 1797164491
 }
