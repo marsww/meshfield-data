@@ -1,5 +1,5 @@
 {
-  "events": 493,
+  "events": 500,
   "fields": [
     {
       "mu": 655,
@@ -142,7 +142,7 @@
       "lon": 121.4540097,
       "name": "陕西南路",
       "owner": "amber",
-      "shield": 50
+      "shield": 100
     },
     {
       "id": "SJJZ",
@@ -166,7 +166,7 @@
       "lon": 121.4548311,
       "name": "肆笑喜剧",
       "owner": "amber",
-      "shield": 65
+      "shield": 90
     },
     {
       "id": "G6ZC",
@@ -206,7 +206,7 @@
       "lon": 121.4557387,
       "name": "上海大戏院",
       "owner": "amber",
-      "shield": 50
+      "shield": 100
     },
     {
       "id": "6KET",
@@ -248,9 +248,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 257359,
-    "at": 1797167496,
-    "cyan": 39091
+    "amber": 286769,
+    "at": 1797205322,
+    "cyan": 41718
   },
   "teams": {
     "amber": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797167496
+  "updated": 1797205322
 }
