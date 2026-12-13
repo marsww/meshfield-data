@@ -112,7 +112,7 @@
       "lon": 121.4814802,
       "name": "陆家浜路",
       "owner": "amber",
-      "shield": 50
+      "shield": 35
     },
     {
       "id": "B2WG",
@@ -234,9 +234,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 205707,
-    "at": 1797082097,
-    "cyan": 33160
+    "amber": 236366,
+    "at": 1797134933,
+    "cyan": 36830
   },
   "teams": {
     "amber": {
@@ -254,5 +254,5 @@
       "portals": 5
     }
   },
-  "updated": 1797082097
+  "updated": 1797134933
 }
