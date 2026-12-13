@@ -1,5 +1,5 @@
 {
-  "events": 500,
+  "events": 506,
   "fields": [
     {
       "mu": 655,
@@ -134,7 +134,7 @@
       "lon": 121.4784338,
       "name": "老西门",
       "owner": "amber",
-      "shield": 25
+      "shield": 100
     },
     {
       "id": "E4A7",
@@ -248,9 +248,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 286769,
-    "at": 1797205322,
-    "cyan": 41718
+    "amber": 287237,
+    "at": 1797205924,
+    "cyan": 41759
   },
   "teams": {
     "amber": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797205322
+  "updated": 1797205924
 }
