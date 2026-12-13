@@ -1,5 +1,5 @@
 {
-  "events": 485,
+  "events": 490,
   "fields": [
     {
       "mu": 655,
@@ -7,6 +7,15 @@
       "v": [
         1,
         2,
+        11
+      ]
+    },
+    {
+      "mu": 710,
+      "owner": "amber",
+      "v": [
+        1,
+        10,
         11
       ]
     },
@@ -95,6 +104,11 @@
       "a": 1,
       "b": 11,
       "owner": "amber"
+    },
+    {
+      "a": 1,
+      "b": 10,
+      "owner": "amber"
     }
   ],
   "portals": [
@@ -112,7 +126,7 @@
       "lon": 121.4814802,
       "name": "陆家浜路",
       "owner": "amber",
-      "shield": 60
+      "shield": 100
     },
     {
       "id": "B2WG",
@@ -234,15 +248,15 @@
     "start": null
   },
   "season_score": {
-    "amber": 243411,
-    "at": 1797147073,
-    "cyan": 37673
+    "amber": 249418,
+    "at": 1797157282,
+    "cyan": 38382
   },
   "teams": {
     "amber": {
-      "fields": 3,
-      "links": 9,
-      "mu": 2089,
+      "fields": 4,
+      "links": 10,
+      "mu": 2799,
       "players": 4,
       "portals": 11
     },
@@ -254,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797147073
+  "updated": 1797157282
 }
