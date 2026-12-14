@@ -1,5 +1,5 @@
 {
-  "events": 522,
+  "events": 528,
   "fields": [
     {
       "mu": 655,
@@ -35,6 +35,15 @@
         2,
         3,
         11
+      ]
+    },
+    {
+      "mu": 180,
+      "owner": "cyan",
+      "v": [
+        5,
+        12,
+        13
       ]
     }
   ],
@@ -109,6 +118,11 @@
       "a": 1,
       "b": 10,
       "owner": "amber"
+    },
+    {
+      "a": 5,
+      "b": 13,
+      "owner": "cyan"
     }
   ],
   "portals": [
@@ -158,7 +172,7 @@
       "lon": 121.4979194,
       "name": "陆家嘴",
       "owner": "cyan",
-      "shield": 25
+      "shield": 100
     },
     {
       "id": "GBMS",
@@ -248,9 +262,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 311049,
-    "at": 1797236551,
-    "cyan": 43886
+    "amber": 315718,
+    "at": 1797242556,
+    "cyan": 44325
   },
   "teams": {
     "amber": {
@@ -261,12 +275,12 @@
       "portals": 11
     },
     "cyan": {
-      "fields": 0,
-      "links": 4,
-      "mu": 250,
+      "fields": 1,
+      "links": 5,
+      "mu": 430,
       "players": 4,
       "portals": 5
     }
   },
-  "updated": 1797236551
+  "updated": 1797242556
 }
