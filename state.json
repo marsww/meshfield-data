@@ -1,5 +1,5 @@
 {
-  "events": 528,
+  "events": 534,
   "fields": [
     {
       "mu": 655,
@@ -35,6 +35,15 @@
         2,
         3,
         11
+      ]
+    },
+    {
+      "mu": 455,
+      "owner": "cyan",
+      "v": [
+        4,
+        5,
+        12
       ]
     },
     {
@@ -123,6 +132,11 @@
       "a": 5,
       "b": 13,
       "owner": "cyan"
+    },
+    {
+      "a": 4,
+      "b": 12,
+      "owner": "cyan"
     }
   ],
   "portals": [
@@ -164,7 +178,7 @@
       "lon": 121.4828695,
       "name": "豫园",
       "owner": "cyan",
-      "shield": 25
+      "shield": 100
     },
     {
       "id": "3WDC",
@@ -262,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 315718,
-    "at": 1797242556,
-    "cyan": 44325
+    "amber": 316187,
+    "at": 1797243159,
+    "cyan": 44460
   },
   "teams": {
     "amber": {
@@ -275,12 +289,12 @@
       "portals": 11
     },
     "cyan": {
-      "fields": 1,
-      "links": 5,
-      "mu": 430,
+      "fields": 2,
+      "links": 6,
+      "mu": 885,
       "players": 4,
       "portals": 5
     }
   },
-  "updated": 1797242556
+  "updated": 1797243159
 }
