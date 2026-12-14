@@ -2,6 +2,25 @@
   "format": 1,
   "reports": [
     {
+      "hour": 1797242400,
+      "kind": "field",
+      "portals": [
+        "SJJZ",
+        "3WDC",
+        "6KET"
+      ],
+      "team": "cyan"
+    },
+    {
+      "hour": 1797242400,
+      "kind": "link",
+      "portals": [
+        "SJJZ",
+        "6KET"
+      ],
+      "team": "cyan"
+    },
+    {
       "hour": 1797238800,
       "kind": "field",
       "portals": [
