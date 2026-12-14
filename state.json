@@ -126,7 +126,7 @@
       "lon": 121.4814802,
       "name": "陆家浜路",
       "owner": "amber",
-      "shield": 100
+      "shield": 85
     },
     {
       "id": "B2WG",
@@ -134,7 +134,7 @@
       "lon": 121.4784338,
       "name": "老西门",
       "owner": "amber",
-      "shield": 100
+      "shield": 85
     },
     {
       "id": "E4A7",
@@ -198,7 +198,7 @@
       "lon": 121.4851146,
       "name": "西藏南路",
       "owner": "amber",
-      "shield": 100
+      "shield": 85
     },
     {
       "id": "DTFA",
@@ -248,9 +248,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 287237,
-    "at": 1797205924,
-    "cyan": 41759
+    "amber": 298908,
+    "at": 1797220935,
+    "cyan": 42802
   },
   "teams": {
     "amber": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797205924
+  "updated": 1797220935
 }
