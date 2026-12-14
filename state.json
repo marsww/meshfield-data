@@ -1,5 +1,5 @@
 {
-  "events": 512,
+  "events": 521,
   "fields": [
     {
       "mu": 655,
@@ -214,7 +214,7 @@
       "lon": 121.5014925,
       "name": "上海观复博物馆",
       "owner": "cyan",
-      "shield": 50
+      "shield": 100
     },
     {
       "id": "BN6M",
@@ -222,7 +222,7 @@
       "lon": 121.5030405,
       "name": "上海环球金融中心",
       "owner": "cyan",
-      "shield": 50
+      "shield": 100
     },
     {
       "id": "A97J",
@@ -248,9 +248,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 304513,
-    "at": 1797228144,
-    "cyan": 43303
+    "amber": 310115,
+    "at": 1797235349,
+    "cyan": 43803
   },
   "teams": {
     "amber": {
@@ -268,5 +268,5 @@
       "portals": 5
     }
   },
-  "updated": 1797228144
+  "updated": 1797235349
 }
