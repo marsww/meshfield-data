@@ -266,7 +266,7 @@
       "lon": 114.2560503,
       "name": "开封北",
       "owner": "amber",
-      "shield": 85
+      "shield": 70
     }
   ],
   "season": {
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 366140,
-    "at": 1797307407,
-    "cyan": 60254
+    "amber": 370809,
+    "at": 1797313412,
+    "cyan": 61730
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1797307407
+  "updated": 1797313412
 }
