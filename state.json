@@ -194,7 +194,7 @@
       "lon": 121.4548311,
       "name": "肆笑喜剧",
       "owner": "amber",
-      "shield": 60
+      "shield": 45
     },
     {
       "id": "G6ZC",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 455782,
-    "at": 1797422702,
-    "cyan": 88597
+    "amber": 456717,
+    "at": 1797423905,
+    "cyan": 88893
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1797422702
+  "updated": 1797423905
 }
