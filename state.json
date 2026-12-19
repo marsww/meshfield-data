@@ -178,7 +178,7 @@
       "lon": 121.4828695,
       "name": "豫园",
       "owner": "cyan",
-      "shield": 40
+      "shield": 25
     },
     {
       "id": "3WDC",
@@ -186,7 +186,7 @@
       "lon": 121.4979194,
       "name": "陆家嘴",
       "owner": "cyan",
-      "shield": 40
+      "shield": 25
     },
     {
       "id": "GBMS",
@@ -242,7 +242,7 @@
       "lon": 121.5014925,
       "name": "上海观复博物馆",
       "owner": "cyan",
-      "shield": 40
+      "shield": 25
     },
     {
       "id": "BN6M",
@@ -250,7 +250,7 @@
       "lon": 121.5030405,
       "name": "上海环球金融中心",
       "owner": "cyan",
-      "shield": 40
+      "shield": 25
     },
     {
       "id": "A97J",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 591172,
-    "at": 1797596837,
-    "cyan": 131405
+    "amber": 635053,
+    "at": 1797653276,
+    "cyan": 145280
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1797596837
+  "updated": 1797653276
 }
