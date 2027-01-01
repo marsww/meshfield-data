@@ -170,7 +170,7 @@
       "lon": 121.4540097,
       "name": "陕西南路",
       "owner": "amber",
-      "shield": 85
+      "shield": 70
     },
     {
       "id": "SJJZ",
@@ -234,7 +234,7 @@
       "lon": 121.4557387,
       "name": "上海大戏院",
       "owner": "amber",
-      "shield": 85
+      "shield": 70
     },
     {
       "id": "6KET",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 1520722,
-    "at": 1798792400,
-    "cyan": 425315
+    "amber": 1530531,
+    "at": 1798805016,
+    "cyan": 428416
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1798792400
+  "updated": 1798805016
 }
