@@ -234,7 +234,7 @@
       "lon": 121.4557387,
       "name": "上海大戏院",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "6KET",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 1575368,
-    "at": 1798862684,
-    "cyan": 442593
+    "amber": 1597317,
+    "at": 1798890915,
+    "cyan": 449533
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1798862684
+  "updated": 1798890915
 }
