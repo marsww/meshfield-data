@@ -170,7 +170,7 @@
       "lon": 121.4540097,
       "name": "陕西南路",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "SJJZ",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 1597317,
-    "at": 1798890915,
-    "cyan": 449533
+    "amber": 1597787,
+    "at": 1798891519,
+    "cyan": 449681
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1798890915
+  "updated": 1798891519
 }
