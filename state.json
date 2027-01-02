@@ -162,7 +162,7 @@
       "lon": 121.4784338,
       "name": "老西门",
       "owner": "amber",
-      "shield": 70
+      "shield": 55
     },
     {
       "id": "E4A7",
@@ -276,9 +276,9 @@
     "start": null
   },
   "season_score": {
-    "amber": 1531467,
-    "at": 1798806220,
-    "cyan": 428712
+    "amber": 1575368,
+    "at": 1798862684,
+    "cyan": 442593
   },
   "teams": {
     "amber": {
@@ -296,5 +296,5 @@
       "portals": 5
     }
   },
-  "updated": 1798806220
+  "updated": 1798862684
 }
